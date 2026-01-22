@@ -1,0 +1,9 @@
+# © 2026 CYBERDUDEBIVASH – All Rights Reserved
+# Sample Zero-Trust Config for ACME Auditor – Copy to config.yaml
+
+premium_key: your-32-char-key
+remote_hosts:
+  - host: example.com
+    username: secureuser
+    password: securepass
+encryption_key: 32bytekeyforfernetencryptionhere
